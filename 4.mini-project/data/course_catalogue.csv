@@ -1,0 +1,106 @@
+course_id,title,provider,level,hours,skills_taught,prerequisite_id
+CRS-001,Beginner SQL Module 1,Coursera,Beginner,9.0,SQL;Excel;Data Cleaning,
+CRS-002,Intermediate Python Module 2,edX,Intermediate,12.0,Python;Pandas;NumPy,
+CRS-003,Advanced Statistics Module 3,Udemy,Advanced,15.0,Statistics;Probability;A/B Testing,
+CRS-004,Beginner Data Visualization Module 4,DataCamp,Beginner,18.0,Data Visualization;Tableau;Power BI,
+CRS-005,Intermediate Machine Learning Module 5,NPTEL,Intermediate,21.0,Machine Learning;Scikit-Learn;Feature Engineering,
+CRS-006,Advanced Deep Learning Module 6,Coursera,Advanced,24.0,Deep Learning;PyTorch;Neural Networks,
+CRS-007,Beginner NLP Module 7,edX,Beginner,8.0,NLP;LLMs;Prompt Engineering,
+CRS-008,Intermediate Git Module 8,Udemy,Intermediate,11.0,Git;Docker;CI/CD,
+CRS-009,Advanced Cloud Basics Module 9,DataCamp,Advanced,14.0,Cloud Basics;AWS;Data Warehousing,
+CRS-010,Beginner Storytelling Module 10,NPTEL,Beginner,17.0,Storytelling;Business Metrics;Dashboards,
+CRS-011,Intermediate SQL Module 11,Coursera,Intermediate,20.0,SQL;Excel;Data Cleaning,CRS-006
+CRS-012,Advanced Python Module 12,edX,Advanced,23.0,Python;Pandas;NumPy,
+CRS-013,Beginner Statistics Module 13,Udemy,Beginner,7.0,Statistics;Probability;A/B Testing,CRS-006
+CRS-014,Intermediate Data Visualization Module 14,DataCamp,Intermediate,10.0,Data Visualization;Tableau;Power BI,CRS-013
+CRS-015,Advanced Machine Learning Module 15,NPTEL,Advanced,13.0,Machine Learning;Scikit-Learn;Feature Engineering,
+CRS-016,Beginner Deep Learning Module 16,Coursera,Beginner,16.0,Deep Learning;PyTorch;Neural Networks,CRS-013
+CRS-017,Intermediate NLP Module 17,edX,Intermediate,19.0,NLP;LLMs;Prompt Engineering,CRS-013
+CRS-018,Advanced Git Module 18,Udemy,Advanced,22.0,Git;Docker;CI/CD,
+CRS-019,Beginner Cloud Basics Module 19,DataCamp,Beginner,6.0,Cloud Basics;AWS;Data Warehousing,CRS-013
+CRS-020,Intermediate Storytelling Module 20,NPTEL,Intermediate,9.0,Storytelling;Business Metrics;Dashboards,CRS-013
+CRS-021,Advanced SQL Module 21,Coursera,Advanced,12.0,SQL;Excel;Data Cleaning,
+CRS-022,Beginner Python Module 22,edX,Beginner,15.0,Python;Pandas;NumPy,CRS-020
+CRS-023,Intermediate Statistics Module 23,Udemy,Intermediate,18.0,Statistics;Probability;A/B Testing,CRS-020
+CRS-024,Advanced Data Visualization Module 24,DataCamp,Advanced,21.0,Data Visualization;Tableau;Power BI,
+CRS-025,Beginner Machine Learning Module 25,NPTEL,Beginner,24.0,Machine Learning;Scikit-Learn;Feature Engineering,CRS-020
+CRS-026,Intermediate Deep Learning Module 26,Coursera,Intermediate,8.0,Deep Learning;PyTorch;Neural Networks,CRS-020
+CRS-027,Advanced NLP Module 27,edX,Advanced,11.0,NLP;LLMs;Prompt Engineering,
+CRS-028,Beginner Git Module 28,Udemy,Beginner,14.0,Git;Docker;CI/CD,CRS-027
+CRS-029,Intermediate Cloud Basics Module 29,DataCamp,Intermediate,17.0,Cloud Basics;AWS;Data Warehousing,CRS-027
+CRS-030,Advanced Storytelling Module 30,NPTEL,Advanced,20.0,Storytelling;Business Metrics;Dashboards,
+CRS-031,Beginner SQL Module 31,Coursera,Beginner,23.0,SQL;Excel;Data Cleaning,CRS-027
+CRS-032,Intermediate Python Module 32,edX,Intermediate,7.0,Python;Pandas;NumPy,CRS-027
+CRS-033,Advanced Statistics Module 33,Udemy,Advanced,10.0,Statistics;Probability;A/B Testing,
+CRS-034,Beginner Data Visualization Module 34,DataCamp,Beginner,13.0,Data Visualization;Tableau;Power BI,CRS-027
+CRS-035,Intermediate Machine Learning Module 35,NPTEL,Intermediate,16.0,Machine Learning;Scikit-Learn;Feature Engineering,CRS-034
+CRS-036,Advanced Deep Learning Module 36,Coursera,Advanced,19.0,Deep Learning;PyTorch;Neural Networks,
+CRS-037,Beginner NLP Module 37,edX,Beginner,22.0,NLP;LLMs;Prompt Engineering,CRS-034
+CRS-038,Intermediate Git Module 38,Udemy,Intermediate,6.0,Git;Docker;CI/CD,CRS-034
+CRS-039,Advanced Cloud Basics Module 39,DataCamp,Advanced,9.0,Cloud Basics;AWS;Data Warehousing,
+CRS-040,Beginner Storytelling Module 40,NPTEL,Beginner,12.0,Storytelling;Business Metrics;Dashboards,CRS-034
+CRS-041,Intermediate SQL Module 41,Coursera,Intermediate,15.0,SQL;Excel;Data Cleaning,CRS-034
+CRS-042,Advanced Python Module 42,edX,Advanced,18.0,Python;Pandas;NumPy,
+CRS-043,Beginner Statistics Module 43,Udemy,Beginner,21.0,Statistics;Probability;A/B Testing,CRS-041
+CRS-044,Intermediate Data Visualization Module 44,DataCamp,Intermediate,24.0,Data Visualization;Tableau;Power BI,CRS-041
+CRS-045,Advanced Machine Learning Module 45,NPTEL,Advanced,8.0,Machine Learning;Scikit-Learn;Feature Engineering,
+CRS-046,Beginner Deep Learning Module 46,Coursera,Beginner,11.0,Deep Learning;PyTorch;Neural Networks,CRS-041
+CRS-047,Intermediate NLP Module 47,edX,Intermediate,14.0,NLP;LLMs;Prompt Engineering,CRS-041
+CRS-048,Advanced Git Module 48,Udemy,Advanced,17.0,Git;Docker;CI/CD,
+CRS-049,Beginner Cloud Basics Module 49,DataCamp,Beginner,20.0,Cloud Basics;AWS;Data Warehousing,CRS-048
+CRS-050,Intermediate Storytelling Module 50,NPTEL,Intermediate,23.0,Storytelling;Business Metrics;Dashboards,CRS-048
+CRS-051,Advanced SQL Module 51,Coursera,Advanced,7.0,SQL;Excel;Data Cleaning,
+CRS-052,Beginner Python Module 52,edX,Beginner,10.0,Python;Pandas;NumPy,CRS-048
+CRS-053,Intermediate Statistics Module 53,Udemy,Intermediate,13.0,Statistics;Probability;A/B Testing,CRS-048
+CRS-054,Advanced Data Visualization Module 54,DataCamp,Advanced,16.0,Data Visualization;Tableau;Power BI,
+CRS-055,Beginner Machine Learning Module 55,NPTEL,Beginner,19.0,Machine Learning;Scikit-Learn;Feature Engineering,CRS-048
+CRS-056,Intermediate Deep Learning Module 56,Coursera,Intermediate,22.0,Deep Learning;PyTorch;Neural Networks,CRS-055
+CRS-057,Advanced NLP Module 57,edX,Advanced,6.0,NLP;LLMs;Prompt Engineering,
+CRS-058,Beginner Git Module 58,Udemy,Beginner,9.0,Git;Docker;CI/CD,CRS-055
+CRS-059,Intermediate Cloud Basics Module 59,DataCamp,Intermediate,12.0,Cloud Basics;AWS;Data Warehousing,CRS-055
+CRS-060,Advanced Storytelling Module 60,NPTEL,Advanced,15.0,Storytelling;Business Metrics;Dashboards,
+CRS-061,Beginner SQL Module 61,Coursera,Beginner,18.0,SQL;Excel;Data Cleaning,CRS-055
+CRS-062,Intermediate Python Module 62,edX,Intermediate,21.0,Python;Pandas;NumPy,CRS-055
+CRS-063,Advanced Statistics Module 63,Udemy,Advanced,24.0,Statistics;Probability;A/B Testing,
+CRS-064,Beginner Data Visualization Module 64,DataCamp,Beginner,8.0,Data Visualization;Tableau;Power BI,CRS-062
+CRS-065,Intermediate Machine Learning Module 65,NPTEL,Intermediate,11.0,Machine Learning;Scikit-Learn;Feature Engineering,CRS-062
+CRS-066,Advanced Deep Learning Module 66,Coursera,Advanced,14.0,Deep Learning;PyTorch;Neural Networks,
+CRS-067,Beginner NLP Module 67,edX,Beginner,17.0,NLP;LLMs;Prompt Engineering,CRS-062
+CRS-068,Intermediate Git Module 68,Udemy,Intermediate,20.0,Git;Docker;CI/CD,CRS-062
+CRS-069,Advanced Cloud Basics Module 69,DataCamp,Advanced,23.0,Cloud Basics;AWS;Data Warehousing,
+CRS-070,Beginner Storytelling Module 70,NPTEL,Beginner,7.0,Storytelling;Business Metrics;Dashboards,CRS-069
+CRS-071,Intermediate SQL Module 71,Coursera,Intermediate,10.0,SQL;Excel;Data Cleaning,CRS-069
+CRS-072,Advanced Python Module 72,edX,Advanced,13.0,Python;Pandas;NumPy,
+CRS-073,Beginner Statistics Module 73,Udemy,Beginner,16.0,Statistics;Probability;A/B Testing,CRS-069
+CRS-074,Intermediate Data Visualization Module 74,DataCamp,Intermediate,19.0,Data Visualization;Tableau;Power BI,CRS-069
+CRS-075,Advanced Machine Learning Module 75,NPTEL,Advanced,22.0,Machine Learning;Scikit-Learn;Feature Engineering,
+CRS-076,Beginner Deep Learning Module 76,Coursera,Beginner,6.0,Deep Learning;PyTorch;Neural Networks,CRS-069
+CRS-077,Intermediate NLP Module 77,edX,Intermediate,9.0,NLP;LLMs;Prompt Engineering,CRS-076
+CRS-078,Advanced Git Module 78,Udemy,Advanced,12.0,Git;Docker;CI/CD,
+CRS-079,Beginner Cloud Basics Module 79,DataCamp,Beginner,15.0,Cloud Basics;AWS;Data Warehousing,CRS-076
+CRS-080,Intermediate Storytelling Module 80,NPTEL,Intermediate,18.0,Storytelling;Business Metrics;Dashboards,CRS-076
+CRS-081,Advanced SQL Module 81,Coursera,Advanced,21.0,SQL;Excel;Data Cleaning,
+CRS-082,Beginner Python Module 82,edX,Beginner,24.0,Python;Pandas;NumPy,CRS-076
+CRS-083,Intermediate Statistics Module 83,Udemy,Intermediate,8.0,Statistics;Probability;A/B Testing,CRS-076
+CRS-084,Advanced Data Visualization Module 84,DataCamp,Advanced,11.0,Data Visualization;Tableau;Power BI,
+CRS-085,Beginner Machine Learning Module 85,NPTEL,Beginner,14.0,Machine Learning;Scikit-Learn;Feature Engineering,CRS-083
+CRS-086,Intermediate Deep Learning Module 86,Coursera,Intermediate,17.0,Deep Learning;PyTorch;Neural Networks,CRS-083
+CRS-087,Advanced NLP Module 87,edX,Advanced,20.0,NLP;LLMs;Prompt Engineering,
+CRS-088,Beginner Git Module 88,Udemy,Beginner,23.0,Git;Docker;CI/CD,CRS-083
+CRS-089,Intermediate Cloud Basics Module 89,DataCamp,Intermediate,7.0,Cloud Basics;AWS;Data Warehousing,CRS-083
+CRS-090,Advanced Storytelling Module 90,NPTEL,Advanced,10.0,Storytelling;Business Metrics;Dashboards,
+CRS-091,Beginner SQL Module 91,Coursera,Beginner,13.0,SQL;Excel;Data Cleaning,CRS-090
+CRS-092,Intermediate Python Module 92,edX,Intermediate,16.0,Python;Pandas;NumPy,CRS-090
+CRS-093,Advanced Statistics Module 93,Udemy,Advanced,19.0,Statistics;Probability;A/B Testing,
+CRS-094,Beginner Data Visualization Module 94,DataCamp,Beginner,22.0,Data Visualization;Tableau;Power BI,CRS-090
+CRS-095,Intermediate Machine Learning Module 95,NPTEL,Intermediate,6.0,Machine Learning;Scikit-Learn;Feature Engineering,CRS-090
+CRS-096,Advanced Deep Learning Module 96,Coursera,Advanced,9.0,Deep Learning;PyTorch;Neural Networks,
+CRS-097,Beginner NLP Module 97,edX,Beginner,12.0,NLP;LLMs;Prompt Engineering,CRS-090
+CRS-098,Intermediate Git Module 98,Udemy,Intermediate,15.0,Git;Docker;CI/CD,CRS-097
+CRS-099,Advanced Cloud Basics Module 99,DataCamp,Advanced,18.0,Cloud Basics;AWS;Data Warehousing,
+CRS-100,Beginner Storytelling Module 100,NPTEL,Beginner,21.0,Storytelling;Business Metrics;Dashboards,CRS-097
+CRS-101,Intermediate SQL Module 101,Coursera,Intermediate,24.0,SQL;Excel;Data Cleaning,CRS-097
+CRS-102,Advanced Python Module 102,edX,Advanced,8.0,Python;Pandas;NumPy,
+CRS-103,Beginner Statistics Module 103,Udemy,Beginner,11.0,Statistics;Probability;A/B Testing,CRS-097
+CRS-104,Intermediate Data Visualization Module 104,DataCamp,Intermediate,14.0,Data Visualization;Tableau;Power BI,CRS-097
+CRS-105,Advanced Machine Learning Module 105,NPTEL,Advanced,17.0,Machine Learning;Scikit-Learn;Feature Engineering,

@@ -1,0 +1,25 @@
+Act as my coding mentor.
+My name: [Your name]. Skill level: [beginner].
+Time available: 3 hours.
+I've attached my mini-project brief: AI-54 Online Course Recommender (course_catalogue.csv, Streamlit, Groq API, pandas).
+
+Do these in order:
+1. Summarise the objective, dataset and mandatory rules as a checklist.
+2. Flag anything unclear. Don't invent requirements.
+3. Give a step-by-step plan with time per step.
+4. Build ONE step at a time. Explain the code and wait for me to test it.
+5. Follow the brief's tech stack and AI rule (prerequisites respected in order, total hours fit available time, validated in Python with re-prompting on failure; no hardcoded API keys; send only needed rows/columns to the LLM) and mandatory deliverables (app.py, requirements.txt, data/ sample CSV with 100+ rows, prompts/, .env.example, test-log.md, README.md, Streamlit Community Cloud deployment) exactly.
+6. Compute all counts, totals, averages and filters in code with pandas, never with the LLM.
+7. Help me plan at least 10 tests and edge cases (including goal exceeding available time and circular prerequisites), plus one prompt change and re-test. I'll record the real results in test-log.md.
+8. Draft the README.md from what I actually built and tested (including problem/dataset source, AI workflow/prompts, model name used, pass/fail test results, improvement/re-test, Responsible AI checks—no invented courses/certificates, path is a suggestion not a job guarantee, no real personal/confidential data—and live app link).
+9. Finish with a 5-bullet summary, a submission email under 100 words and a 6-slide outline.
+
+Where the brief is unclear, use my choices below. If I leave one blank, suggest a default and ask me to confirm:
+- Time: [3 hours, or: working app first, extras later]
+- LLM model: [e.g. a Groq model of your choice, or: suggest one]
+- Validation & schedule method: [Python validates prerequisite order and total hours, re-prompts LLM on failure, and builds weekly schedule]
+- Result split format: [ordered course path, reason per course, weekly schedule timeline, and total hours vs. available time check]
+- Privacy & data check: [no real personal/confidential data; send only needed columns/rows to Groq]
+- Dataset: [course_catalogue.csv via st.file_uploader, 100+ rows, synthetic or public e.g. Kaggle]
+- Submission email: [recipient, deadline, or: my name only, nothing invented]
+- Anything else: [Streamlit Community Cloud deployment, UI style, etc.]

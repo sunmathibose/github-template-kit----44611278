@@ -1,0 +1,34 @@
+Act as my system design mentor.
+My name: [Your name]. Skill level: [beginner].
+Time available: 3 hours.
+I've attached my project brief: AI-54 Online Course Recommender (course_catalogue.csv, Streamlit, Groq API, pandas).
+
+Do these in order:
+1. Summarise the project goal, users, inputs, outputs and mandatory rules as a checklist.
+2. Flag anything unclear. Don't invent requirements.
+3. Design the system and explain it simply:
+   a. Overall architecture and data flow, step by step (input to output)
+   b. Components and what each one does
+   c. Tools and libraries, with one line on why each is used
+   d. Where AI/LLM is used (extract goal, current level and weekly hours as JSON; order course_ids respecting prerequisites; explain why each course is in the path) and where it must NOT be used (counts, totals, averages, filters, prerequisite/hour validation, and weekly schedule stay in pandas/Python)
+   e. Data structures: the key columns (`course_id`, `title`, `provider`, `level`, `hours`, `skills_taught`, `prerequisite_id`) and what is stored where
+   f. Error handling: bad/empty file, missing required columns, API failure, empty results, invalid AI output, circular prerequisites, or hours exceeding available time
+   g. Security: GROQ_API_KEY in st.secrets or .env only (never hardcoded/committed), no real personal/confidential data uploaded, and sending only needed rows/columns to the LLM
+4. Draw an architecture diagram.
+5. Show the trade-offs of my customized choices below and recommend one for each.
+6. Finish with a build order I can follow, with time per step.
+
+Follow the brief's tech stack and rules exactly. Never invent features.
+
+My choices (if blank, suggest a default and ask me to confirm):
+- Dataset source: [course_catalogue.csv via st.file_uploader; 100+ rows; synthetic or public e.g. Kaggle]
+- Dataset size and columns: [100+ rows; course_id, title, provider, level, hours, skills_taught, prerequisite_id]
+- LLM provider and model: [Groq API, model name, or: suggest one]
+- Task split: [LLM extracts goal/level/weekly_hours JSON, orders course_ids respecting prerequisites, and explains each course; pandas/Python filters level/skills_taught, computes totals/counts, validates order & hours with re-prompting, and builds weekly schedule]
+- Ordering & validation method: [LLM returns ordered course_ids + reasons, validated in Python for prerequisites and total hours with re-prompt on failure]
+- Result split format: [ordered course path, reason for each course, weekly schedule timeline, and total hours vs. available time check]
+- Frontend and tools: [Streamlit (app.py), pandas, Groq API, python-dotenv / st.secrets]
+- Privacy step: [no real personal/confidential data; send only necessary rows/columns to Groq]
+- Deployment: [Streamlit Community Cloud with GROQ_API_KEY in app Secrets; GitHub repo with app.py, requirements.txt, data/ sample CSV, prompts/, .env.example, test-log.md, README.md]
+- Constraints: [3-hour build duration, free tier limits, Python prerequisite/hour validation with re-prompt, no invented courses/certificates, path is a suggestion not a job guarantee]
+- Anything else: [10+ tests in test-log.md including time-exceeded and circular prerequisite edge cases, plus one prompt change and re-test]
